@@ -1,0 +1,153 @@
+{
+  "loop": {
+    "seconds": 32.266666666666666,
+    "tail_folded_seconds": 0.096,
+    "lufs": -13.6,
+    "phone_lufs": -15.6,
+    "peak_dbfs": -2.59,
+    "gain_reduction": {
+      "over_1db_pct": 25.9,
+      "over_3db_pct": 2.5,
+      "over_6db_pct": 0.0,
+      "max_db": 4.9
+    }
+  },
+  "plan": [
+    {
+      "section": "tries",
+      "bars": "1-4",
+      "chords": [
+        "B",
+        "B",
+        "C",
+        "B"
+      ],
+      "what": "code 1 2 3 4, CLUNK; code 9 0 0 9, CLUNK (wheel 1 runs up, then down)",
+      "balance_20_60_150_1k_5k": [
+        5,
+        61,
+        28,
+        6
+      ]
+    },
+    {
+      "section": "inside",
+      "bars": "5-8",
+      "chords": [
+        "Em",
+        "Em",
+        "Am",
+        "Am"
+      ],
+      "what": "cutaway: 3 1 0 5 (wheel 2 red), 3 7 0 3 (wheel 4 red), scramble",
+      "balance_20_60_150_1k_5k": [
+        10,
+        35,
+        42,
+        13
+      ]
+    },
+    {
+      "section": "crack",
+      "bars": "9-12",
+      "chords": [
+        "Am",
+        "C",
+        "Em",
+        "C"
+      ],
+      "what": "one wheel a bar rolls until its notch catches; snare roll as the shackle strains",
+      "balance_20_60_150_1k_5k": [
+        8,
+        44,
+        42,
+        6
+      ]
+    },
+    {
+      "section": "drop",
+      "bars": "13-16",
+      "chords": [
+        "B",
+        "C",
+        "Am",
+        "C"
+      ],
+      "what": "speed-crack: the shackle springs up, slams shut, the dials spin away and roll back into 3 7 0 5, open again",
+      "balance_20_60_150_1k_5k": [
+        4,
+        48,
+        36,
+        12
+      ]
+    },
+    {
+      "section": "drop2",
+      "bars": "17-18",
+      "chords": [
+        "Em",
+        "Am"
+      ],
+      "what": "double time: two opens a bar, the dials snap straight onto the code",
+      "balance_20_60_150_1k_5k": [
+        5,
+        23,
+        57,
+        14
+      ]
+    },
+    {
+      "section": "lockup",
+      "bars": "19-22",
+      "chords": [
+        "B",
+        "C",
+        "B",
+        "C"
+      ],
+      "what": "slam shut, 6 4 8 2 CLUNK, cutaway closes, 7 0 1 2 CLUNK, back to frame 0",
+      "balance_20_60_150_1k_5k": [
+        4,
+        61,
+        27,
+        8
+      ]
+    }
+  ],
+  "identical_neighbour_blocks": [],
+  "stem_db_vs_kick": {
+    "kick": 0.0,
+    "sub": -6.0,
+    "bass": -5.0,
+    "lead": -4.0,
+    "hats": -7.0,
+    "set": -9.0,
+    "mid": -10.0,
+    "chord": -7.0,
+    "clunk": -6.0,
+    "clap": -7.0,
+    "roll": -9.0
+  },
+  "harmony": {
+    "pitched_notes": 549,
+    "all_chord_tones": true,
+    "clipped_at_chord_changes": true
+  },
+  "sync": {
+    "events": 758,
+    "events_by_instrument": {
+      "bass": 111,
+      "chord": 9,
+      "clap": 9,
+      "clunk": 14,
+      "hats": 164,
+      "kick": 86,
+      "lead": 164,
+      "mid": 26,
+      "roll": 8,
+      "set": 81,
+      "sub": 86
+    },
+    "max_event_off_frame_grid_frames": 0.5
+  }
+}

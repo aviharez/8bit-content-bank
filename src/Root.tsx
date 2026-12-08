@@ -17,11 +17,16 @@ import { MontyHall, MontyHallCover } from "./videos/monty-hall/MontyHall";
 import { TheBeatFactory, TheBeatFactoryCover } from "./videos/the-beat-factory/TheBeatFactory";
 import { BeatRace, BeatRaceCover } from "./videos/beat-race/BeatRace";
 import { ComboLock, ComboLockCover } from "./videos/combo-lock/ComboLock";
+import { FourStroke, FourStrokeCover } from "./videos/four-stroke/FourStroke";
 
 // One folder per series; one registration per video. Entertainment series first, legacy science explainers after.
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="four-stroke">
+        <FourStroke />
+        <FourStrokeCover />
+      </Folder>
       <Folder name="combo-lock">
         <ComboLock />
         <ComboLockCover />

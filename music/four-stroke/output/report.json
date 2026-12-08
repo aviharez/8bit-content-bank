@@ -1,0 +1,142 @@
+{
+  "loop": {
+    "seconds": 27.733333333333334,
+    "tail_folded_seconds": 0.061,
+    "lufs": -14.3,
+    "phone_lufs": -15.5,
+    "peak_dbfs": -3.22,
+    "gain_reduction": {
+      "over_1db_pct": 19.2,
+      "over_3db_pct": 0.6,
+      "over_6db_pct": 0.0,
+      "max_db": 3.6
+    }
+  },
+  "plan": [
+    {
+      "section": "one",
+      "bars": "1-4",
+      "chords": [
+        "Gm",
+        "Gm",
+        "Ab",
+        "Ab"
+      ],
+      "what": "cylinder 1 alone, a stroke per 2 beats: BOOM PUSH PULL SQUEEZE, twice; hook A",
+      "balance_20_60_150_1k_5k": [
+        7,
+        25,
+        46,
+        22
+      ]
+    },
+    {
+      "section": "four",
+      "bars": "5-8",
+      "chords": [
+        "Eb",
+        "Cm",
+        "Bb",
+        "Ab"
+      ],
+      "what": "the block cuts open: four cylinders, a stroke per beat, firing 1-3-4-2; hook B",
+      "balance_20_60_150_1k_5k": [
+        3,
+        36,
+        41,
+        20
+      ]
+    },
+    {
+      "section": "rev",
+      "bars": "9-10",
+      "chords": [
+        "Gm",
+        "Ab"
+      ],
+      "what": "3,200 RPM: a stroke per 8th, off-beat sparks pulse; hook C",
+      "balance_20_60_150_1k_5k": [
+        5,
+        30,
+        38,
+        27
+      ]
+    },
+    {
+      "section": "climb",
+      "bars": "11-12",
+      "chords": [
+        "Eb",
+        "Ab"
+      ],
+      "what": "6,400 RPM: a stroke per 16th, the block heats up, snare roll on the sparks; hook C' rising",
+      "balance_20_60_150_1k_5k": [
+        2,
+        34,
+        44,
+        20
+      ]
+    },
+    {
+      "section": "drop",
+      "bars": "13-14",
+      "chords": [
+        "Gm",
+        "Ab"
+      ],
+      "what": "REDLINE: every exhaust stroke shoots a flame out of its stack, the block glows red; hook D",
+      "balance_20_60_150_1k_5k": [
+        5,
+        32,
+        41,
+        22
+      ]
+    },
+    {
+      "section": "turn",
+      "bars": "15-16",
+      "chords": [
+        "Cm",
+        "Ab"
+      ],
+      "what": "back to 800 RPM: the block closes on cylinder 1, one slow cycle into the first BOOM; hook A answer",
+      "balance_20_60_150_1k_5k": [
+        4,
+        29,
+        41,
+        26
+      ]
+    }
+  ],
+  "stem_db_vs_kick": {
+    "kick": 0.0,
+    "bass": -6.0,
+    "pulse": -8.0,
+    "pad": -11.0,
+    "lead": -2.0,
+    "harm": -6.0,
+    "stab": -7.0,
+    "clap": -6.0,
+    "snare": -8.0,
+    "hats": -5.0
+  },
+  "harmony": {
+    "pitched_notes": 693,
+    "all_chord_tones": true,
+    "clipped_at_chord_changes": true
+  },
+  "sync": {
+    "events": 633,
+    "events_by_instrument": {
+      "bass": 208,
+      "clap": 16,
+      "hats": 108,
+      "kick": 52,
+      "lead": 144,
+      "pad": 16,
+      "pulse": 46,
+      "snare": 24,
+      "stab": 19
+    }
+  }
+}

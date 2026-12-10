@@ -1,0 +1,146 @@
+{
+  "loop": {
+    "seconds": 32.0,
+    "tail_folded_seconds": 0.225,
+    "lufs": -13.5,
+    "phone_lufs": -15.5,
+    "peak_dbfs": -3.03,
+    "gain_reduction": {
+      "over_1db_pct": 31.9,
+      "over_3db_pct": 0.5,
+      "over_6db_pct": 0.0,
+      "max_db": 3.9
+    }
+  },
+  "plan": [
+    {
+      "section": "slow",
+      "bars": "1-4",
+      "chords": [
+        "Dm",
+        "Dm",
+        "Bb",
+        "C"
+      ],
+      "what": "close-up cutaway, 1 stitch/bar: pierce, catch, 360 wrap around floating bobbin, snap lock; Hook A",
+      "balance_20_60_150_1k_5k": [
+        1,
+        55,
+        33,
+        11
+      ]
+    },
+    {
+      "section": "double",
+      "bars": "5-8",
+      "chords": [
+        "Dm",
+        "Bb",
+        "F",
+        "C"
+      ],
+      "what": "300 SPM: 1 stitch/2 beats, seam marches left, stabs & open hats enter; Hook B",
+      "balance_20_60_150_1k_5k": [
+        3,
+        61,
+        26,
+        10
+      ]
+    },
+    {
+      "section": "fast",
+      "bars": "9-12",
+      "chords": [
+        "Gm",
+        "Bb",
+        "Dm",
+        "Am"
+      ],
+      "what": "600 SPM: 1 stitch/beat, 3/4 view of streaming stitch chain, 16th metal hats; Hook C",
+      "balance_20_60_150_1k_5k": [
+        3,
+        51,
+        35,
+        11
+      ]
+    },
+    {
+      "section": "climb",
+      "bars": "13-14",
+      "chords": [
+        "Bb",
+        "C"
+      ],
+      "what": "1,200 SPM: 1 stitch/8th, snare roll on tension disc, bar 14 beat 4 pre-drop hold; Hook C-rise",
+      "balance_20_60_150_1k_5k": [
+        1,
+        38,
+        45,
+        17
+      ]
+    },
+    {
+      "section": "drop",
+      "bars": "15-18",
+      "chords": [
+        "Dm",
+        "Bb",
+        "C",
+        "Am"
+      ],
+      "what": "MAX 1,200 SPM: neon zig-zag embroidery ignites across cloth, glowing rotary halo; Hook D",
+      "balance_20_60_150_1k_5k": [
+        1,
+        37,
+        43,
+        18
+      ]
+    },
+    {
+      "section": "turn",
+      "bars": "19-20",
+      "chords": [
+        "Bb",
+        "C"
+      ],
+      "what": "back to 150 SPM: 2 slow stitches cooling neon glow & gliding back to frame 0; Hook A-turn",
+      "balance_20_60_150_1k_5k": [
+        2,
+        56,
+        33,
+        9
+      ]
+    }
+  ],
+  "stem_db_vs_kick": {
+    "kick": 0.0,
+    "bass": -5.5,
+    "lead": -4.0,
+    "harm": -6.5,
+    "stab": -4.5,
+    "pad": -6.0,
+    "clap": -7.0,
+    "hats": -10.5,
+    "openhat": -9.0,
+    "snare": -8.0
+  },
+  "harmony": {
+    "pitched_notes": 763,
+    "all_chord_tones": true,
+    "clipped_at_chord_changes": true
+  },
+  "sync": {
+    "events": 872,
+    "events_by_instrument": {
+      "bass": 237,
+      "clap": 39,
+      "hats": 212,
+      "kick": 79,
+      "lead": 155,
+      "openhat": 55,
+      "pad": 20,
+      "snare": 23,
+      "stab": 52
+    }
+  }
+}

@@ -12,3 +12,8 @@ __pycache__
 
 # the owner's reference sample and its analyses (not ours to publish)
 audio-analytic-AI/
+
+# Local renders and per-layer stems (rebuildable; the shipped MP4 lives in prod-ready/)
+renders/
+music/*/output/stems/
+music/*/output/sketch-stems/

@@ -18,17 +18,12 @@ import { TheBeatFactory, TheBeatFactoryCover } from "./videos/the-beat-factory/T
 import { BeatRace, BeatRaceCover } from "./videos/beat-race/BeatRace";
 import { ComboLock, ComboLockCover } from "./videos/combo-lock/ComboLock";
 import { FourStroke, FourStrokeCover } from "./videos/four-stroke/FourStroke";
-import { ClawDuelLook, ClawDuelLookClose } from "./videos/claw-duel/ClawDuel";
 import { SewingMachine, SewingMachineCover } from "./videos/sewing-machine/SewingMachine";
 
 // One folder per series; one registration per video. Entertainment series first, legacy science explainers after.
 export const RemotionRoot: React.FC = () => {
   return (
     <>
-      <Folder name="claw-duel">
-        <ClawDuelLook />
-        <ClawDuelLookClose />
-      </Folder>
       <Folder name="sewing-machine">
         <SewingMachine />
         <SewingMachineCover />

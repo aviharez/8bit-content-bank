@@ -61,6 +61,8 @@ Implement a seeded or explicitly scripted race that reaches a plausible result; 
 
 **Slug:** `thousand-bricks` · **Composition:** `ThousandBricks` · **Pillar:** Beat Arcade
 
+> **Rejected (2026-12-05).** Built and rendered; the owner called it "jelek banget" and all its files were deleted. Do not rebuild this brief.
+
 **Hook:** Every hit makes a beat. **Promise:** one starting ball breaks 1,000 visible/countable bricks; upgrades accelerate destruction. **Payoff:** remaining count reaches zero on the drop or its final accent. Do not claim 1,000 unless the timeline verifies exactly 1,000 initial breakable brick IDs. One initial ball is allowed to split if explicitly shown as an upgrade, and title/metadata must not imply a single ball throughout. Alternative hook/title: “One Ball Starts a Brick Storm.”
 
 Scene: pixelated 3D breakout arena, stacked brick field with visible remaining counter, paddles/launch rail, distinct colors by instrument. Use seeded/authored paths with musically timed contacts; each brick removes only once. Kick = paddle/launch plate hit; bass = charged travel state; lead = selected colored block hits; hats = grouped small fragments; stabs = power-up gates. Multiple same-step breaks may share a chord/impact, but show the whole cluster as a meaningful burst. Bound polyphony and particles. Choose separate hard-techno flavor and hook; avoid copying Factory or Race.

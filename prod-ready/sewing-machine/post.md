@@ -46,12 +46,12 @@ Hard techno, acid-sync flavour: **150 BPM** (12 frames/beat, 16th = exact 3 fram
 
 | Bars | Section | Chords | Hook | Balance (20-60 / 60-150 / 150-1k / 1-5k Hz) |
 |---|---|---|---|---|
-| 1–4 | `slow` (150 SPM) | `Dm Dm Bb C` | A / A' | 1 / 50 / 34 / 15 |
-| 5–8 | `double` (300 SPM) | `Dm Bb F C` | B | 2 / 45 / 36 / 18 |
-| 9–12 | `fast` (600 SPM) | `Gm Bb Dm Am` | C | 2 / 39 / 38 / 21 |
-| 13–14 | `climb` (1,200 SPM) | `Bb C` | C-rise | 1 / 30 / 43 / 26 |
-| 15–18 | `drop` (MAX 1,200 SPM) | `Dm Bb C Am` | D | 1 / 30 / 42 / 27 |
-| 19–20 | `turn` (150 SPM) | `Bb C` | A-turn | 2 / 50 / 35 / 13 |
+| 1–4 | `slow` (150 SPM) | `Dm Dm Bb C` | A / A' | 1 / 55 / 33 / 11 |
+| 5–8 | `double` (300 SPM) | `Dm Bb F C` | B | 3 / 61 / 26 / 10 |
+| 9–12 | `fast` (600 SPM) | `Gm Bb Dm Am` | C | 3 / 51 / 35 / 11 |
+| 13–14 | `climb` (1,200 SPM) | `Bb C` | C-rise | 1 / 38 / 45 / 17 |
+| 15–18 | `drop` (MAX 1,200 SPM) | `Dm Bb C Am` | D | 1 / 37 / 43 / 18 |
+| 19–20 | `turn` (150 SPM) | `Bb C` | A-turn | 2 / 56 / 33 / 9 |
 
 **Contrast vs last three releases:**
 - Inside Your Engine: 138.46 BPM, G Phrygian, driven `kick_909` rumble, clipped-sine riser.
@@ -60,9 +60,8 @@ Hard techno, acid-sync flavour: **150 BPM** (12 frames/beat, 16th = exact 3 fram
 - **Here:** 150 BPM, D Aeolian, **swoop kick** (D2/C2 chord tones), rolling 16th **`acid_bass`** (cutoff 520 → 2,550 Hz), clipped-sine lead + clipped-sine harmony (the `sync_lead` of v1 was swapped out: the owner found it felt bad on Beat Race). Differs from the last three on tempo, key, kick, bass and groove; the lead stays in the clipped-sine family on purpose.
 
 **Measured checks:**
-- `analyze_audio.py`: all bands agree on **150 BPM** (`75.0` half-time across full, kick, hat). Sub / bass / mid / presence / air = `2.7 / 16.1 / 40.8 / 18.2 / 20.1 %`. RMS rises smoothly from `-18.2 dB` to `-15.0 dB` at drop and returns to `-17.1 dB`.
-- `analyze_swoop.py`: pitch swoops `205 → 158 → 128 → 108 → 84 → 76 Hz` onto D2, level steady within 3 dB, harmonics `[0, -6, -7, -13, -10, -16] dB`.
-- `analyze_bass.py`: low-end wall `min/max = 0.85`, bass grit `1.38` (target `1.27–1.58`).
+- `analyze_audio.py` (v2): all bands agree on **150 BPM** (`75.0` half-time across full, kick, hat). Sub / bass / mid / presence / air = `3.2 / 18.1 / 38.5 / 13.1 / 24.5 %`. Its key estimate (F# major) is a detector bias on the short distorted acid notes: per-stem FFT puts bass at D2 (73 Hz), lead D5/F5, pad D3, kick landing on D.
+- `analyze_swoop.py` (v2): pitch swoops `193 → 169 → 125 → 108 → 84 → 76 Hz` onto D2, level steady within 3 dB.
 - `finish_loop`: `-13.5 LUFS`, phone loudness `-15.5 LUFS`, peak `-3.03 dBFS`, limiter max `3.9 dB`, `0.5%` over 3 dB.
 - Stems vs kick: bass -5.5, lead -4.0, harm -6.5, stab -4.5, pad -6.0, clap -7.0 dB (kick ~4 dB over the lead).
 - Band balance (20-60 / 60-150 / 150-1k / 1-5k %): slow 1/55/33/11, double 3/61/26/10, fast 3/51/35/11, climb 1/38/45/17, drop 1/37/43/18, turn 2/56/33/9. The 60-150 Hz share runs well over the 29 % target in bars 1-12 because the kick and acid bass sit forward; left for the owner to judge by ear.
@@ -105,7 +104,15 @@ Animated to the music.
 #pixelart #techno #sewingmachine
 ```
 
-Facebook uses the same caption.
+## Facebook
+
+**Caption** (174 characters, 100-200 with at most 3 hashtags, the owner's Facebook rule):
+
+```
+Wait, how does the blue thread loop all the way around that bobbin? 👀 One stitch of a sewing machine, slowed down 4x. Animated to the music.
+
+#pixelart #techno #sewingmachine
+```
 
 ---
 
@@ -143,8 +150,8 @@ How a Sewing Machine Ties a Knot 🧵
 
 ## Before you post
 
-- [ ] Owner watch & listen approval (explicit go-ahead required before pushing/posting)
-- [ ] Listen to the whole track on a phone speaker (check acid bass & sync lead balance)
+- [x] Owner approval (2026-12-10)
+- [ ] Listen to the whole track on a phone speaker (check acid bass & lead balance)
 - [ ] Step through 4 bars of each section with sound on
 - [ ] Run `ig-caption` / `ig-human` linter on the captions if available
 - [ ] Same day on all platforms

@@ -1,0 +1,155 @@
+{
+  "loop": {
+    "seconds": 38.4,
+    "tail_folded_seconds": 0.233,
+    "lufs": -12.4,
+    "phone_lufs": -15.6,
+    "peak_dbfs": -3.46,
+    "gain_reduction": {
+      "over_1db_pct": 39.6,
+      "over_3db_pct": 0.3,
+      "over_6db_pct": 0.0,
+      "max_db": 3.2
+    }
+  },
+  "plan": [
+    {
+      "section": "hook",
+      "bars": "1-4",
+      "chords": [
+        "C#m",
+        "C#m",
+        "A",
+        "A"
+      ],
+      "what": "red slips on frame 0; blue scores; red scores (1-1); blue slips",
+      "balance_20_60_150_1k_5k": [
+        4,
+        67,
+        20,
+        9
+      ]
+    },
+    {
+      "section": "trade",
+      "bars": "5-8",
+      "chords": [
+        "F#m",
+        "F#m",
+        "A",
+        "A"
+      ],
+      "what": "red hits the lip; blue scores (1-2); red slips; blue whiffs. Hats add 16ths",
+      "balance_20_60_150_1k_5k": [
+        7,
+        60,
+        21,
+        12
+      ]
+    },
+    {
+      "section": "build",
+      "bars": "9-12",
+      "chords": [
+        "C#m",
+        "C#m",
+        "F#m",
+        "F#m"
+      ],
+      "what": "red scores (2-2); match point: blue slips, red whiffs, blue hits the lip. Bass on every off-beat",
+      "balance_20_60_150_1k_5k": [
+        4,
+        57,
+        27,
+        13
+      ]
+    },
+    {
+      "section": "tension",
+      "bars": "13-16",
+      "chords": [
+        "A",
+        "A",
+        "F#m",
+        "F#m"
+      ],
+      "what": "both go for gold and slip; bar 15 both lift together; bar 16 held breath: blue's capsule hits the lip, red lets go",
+      "balance_20_60_150_1k_5k": [
+        5,
+        49,
+        34,
+        13
+      ]
+    },
+    {
+      "section": "drop",
+      "bars": "17-20",
+      "chords": [
+        "C#m",
+        "C#m",
+        "F#m",
+        "A"
+      ],
+      "what": "RED WINS 3-2; jackpot, one more prize every bar; blue dark",
+      "balance_20_60_150_1k_5k": [
+        6,
+        63,
+        25,
+        6
+      ]
+    },
+    {
+      "section": "turn",
+      "bars": "21-24",
+      "chords": [
+        "C#m",
+        "C#m",
+        "A",
+        "A"
+      ],
+      "what": "x4; lamps out, prizes rain back, 0-0; blue wakes; red steps onto the yellow bear (frame 0)",
+      "balance_20_60_150_1k_5k": [
+        3,
+        75,
+        18,
+        4
+      ]
+    }
+  ],
+  "identical_neighbour_blocks": [],
+  "stem_db_vs_kick": {
+    "kick": 0.0,
+    "bass": -4.0,
+    "red": -4.0,
+    "blue": -5.0,
+    "grab": -9.0,
+    "hats": -9.0,
+    "mid": -11.0,
+    "chord": -8.0,
+    "clunk": -7.0,
+    "clap": -7.0,
+    "roll": -9.0
+  },
+  "harmony": {
+    "pitched_notes": 559,
+    "all_chord_tones": true,
+    "clipped_at_chord_changes": true
+  },
+  "sync": {
+    "events": 825,
+    "events_by_instrument": {
+      "bass": 166,
+      "blue": 84,
+      "chord": 5,
+      "clap": 9,
+      "clunk": 6,
+      "grab": 59,
+      "hats": 217,
+      "kick": 92,
+      "lead": 127,
+      "mid": 48,
+      "roll": 12
+    },
+    "max_event_off_frame_grid_frames": 0
+  }
+}

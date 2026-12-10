@@ -20,11 +20,16 @@ import { ComboLock, ComboLockCover } from "./videos/combo-lock/ComboLock";
 import { FourStroke, FourStrokeCover } from "./videos/four-stroke/FourStroke";
 import { ClawDuelComp, ClawDuelCover } from "./videos/claw-duel/ClawDuel";
 import { SewingMachine, SewingMachineCover } from "./videos/sewing-machine/SewingMachine";
+import { TopBattle, TopBattleCover } from "./videos/top-battle/TopBattle";
 
 // One folder per series; one registration per video. Entertainment series first, legacy science explainers after.
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="top-battle">
+        <TopBattle />
+        <TopBattleCover />
+      </Folder>
       <Folder name="claw-duel">
         <ClawDuelComp />
         <ClawDuelCover />

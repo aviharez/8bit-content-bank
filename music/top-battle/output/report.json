@@ -1,0 +1,173 @@
+{
+  "bpm": 128.57142857142858,
+  "bars": 12,
+  "seconds": 22.4,
+  "winner": "R",
+  "ko": 24,
+  "loop": {
+    "seconds": 22.4,
+    "tail_folded_seconds": 0.0,
+    "lufs": -13.2,
+    "phone_lufs": -15.6,
+    "peak_dbfs": -2.44,
+    "gain_reduction": {
+      "over_1db_pct": 22.0,
+      "over_3db_pct": 1.8,
+      "over_6db_pct": 0.0,
+      "max_db": 5.5
+    }
+  },
+  "plan": [
+    {
+      "section": "intro",
+      "bars": "1-2",
+      "what": "Red smashes a block (ATTACK); Blue's shield stops one (DEFENSE)",
+      "chords": [
+        "Cm",
+        "Fm"
+      ],
+      "hook": [
+        "A (Red alone)",
+        "A answer (Blue alone)"
+      ],
+      "balance_20_60_150_1k_5k": [
+        1,
+        59,
+        28,
+        12
+      ]
+    },
+    {
+      "section": "fight",
+      "bars": "3-6",
+      "what": "curving paths, clashes from new angles, wall ricochets; Red's DASH bounces off the shield (bar 5)",
+      "chords": [
+        "Cm",
+        "Ab",
+        "Fm",
+        "Gm"
+      ],
+      "hook": [
+        "A",
+        "A'",
+        "B (shield holds)",
+        "B'"
+      ],
+      "balance_20_60_150_1k_5k": [
+        1,
+        54,
+        33,
+        11
+      ]
+    },
+    {
+      "section": "knockout",
+      "bars": "7-8",
+      "what": "DASH breaks the shield; Blue skids to the wall, its rim taps the floor each beat, it falls",
+      "chords": [
+        "Cm",
+        "Ab"
+      ],
+      "hook": [
+        "C (Red's run)",
+        "C' (Blue fading)"
+      ],
+      "balance_20_60_150_1k_5k": [
+        1,
+        60,
+        32,
+        6
+      ]
+    },
+    {
+      "section": "win",
+      "bars": "9-10",
+      "what": "Blue rolls to a stop; Red spins alone, glowing: RED WINS",
+      "chords": [
+        "Cm",
+        "Ab"
+      ],
+      "hook": [
+        "W (Red wins)",
+        "W'"
+      ],
+      "balance_20_60_150_1k_5k": [
+        1,
+        42,
+        49,
+        8
+      ]
+    },
+    {
+      "section": "reset",
+      "bars": "11-12",
+      "what": "Blue is lifted out, Red glides back, a block drops in: the next round",
+      "chords": [
+        "Fm",
+        "Gm"
+      ],
+      "hook": [
+        "W''",
+        "turn"
+      ],
+      "balance_20_60_150_1k_5k": [
+        0,
+        42,
+        49,
+        8
+      ]
+    }
+  ],
+  "stem_rms_db_vs_kick": {
+    "kick": 0.0,
+    "bass": -4.0,
+    "red": -3.5,
+    "red2": -8.0,
+    "blue": -5.0,
+    "spark": -7.0,
+    "glow": -9.0,
+    "dash": -5.0,
+    "clap": -6.0,
+    "hats": -8.0,
+    "gate": -4.0,
+    "roll": -6.0
+  },
+  "identical_neighbour_blocks": [],
+  "sync": {
+    "events": 279,
+    "events_by_instrument": {
+      "bass": 88,
+      "blue": 23,
+      "clap": 8,
+      "dash": 3,
+      "gate": 3,
+      "glow": 3,
+      "hats": 8,
+      "kick": 48,
+      "red": 55,
+      "red2": 23,
+      "roll": 5,
+      "spark": 12
+    },
+    "max_note_off_frame_grid_frames": 0.5
+  },
+  "notes_per_bus": {
+    "kick": 48,
+    "bass": 88,
+    "red": 55,
+    "red2 lo": 23,
+    "blue": 23,
+    "spark lo": 6,
+    "spark hi": 6,
+    "glow lo": 3,
+    "glow hi": 3,
+    "dash lo": 3,
+    "dash hi": 3,
+    "clap": 8,
+    "hats": 8,
+    "gate cm": 1,
+    "gate fm": 2,
+    "roll cm": 2,
+    "roll ab": 3
+  }
+}

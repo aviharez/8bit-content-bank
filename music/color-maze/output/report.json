@@ -1,0 +1,211 @@
+{
+  "bpm": 163.63636363636363,
+  "bars": 32,
+  "seconds": 46.93333333333334,
+  "loop": {
+    "seconds": 46.93333333333333,
+    "tail_folded_seconds": 0.036,
+    "lufs": -12.9,
+    "phone_lufs": -15.5,
+    "peak_dbfs": -3.73,
+    "gain_reduction": {
+      "over_1db_pct": 23.3,
+      "over_3db_pct": 0.0,
+      "over_6db_pct": 0.0,
+      "max_db": 2.9
+    }
+  },
+  "plan": [
+    {
+      "section": "start",
+      "bars": "1-4",
+      "chords": [
+        "Am",
+        "Am",
+        "Bb",
+        "Am"
+      ],
+      "hook": [
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "balance_20_60_150_1k_5k": [
+        19,
+        58,
+        20,
+        2
+      ]
+    },
+    {
+      "section": "race A",
+      "bars": "5-12",
+      "chords": [
+        "Am",
+        "Am",
+        "Bb",
+        "Am",
+        "Am",
+        "Am",
+        "Gm",
+        "Bb"
+      ],
+      "hook": [
+        "A'",
+        "A'",
+        "A'",
+        "A'",
+        "B",
+        "B",
+        "B",
+        "B"
+      ],
+      "balance_20_60_150_1k_5k": [
+        17,
+        52,
+        26,
+        5
+      ]
+    },
+    {
+      "section": "race B",
+      "bars": "13-20",
+      "chords": [
+        "Dm",
+        "Dm",
+        "Bb",
+        "Am",
+        "Dm",
+        "Dm",
+        "Gm",
+        "Am"
+      ],
+      "hook": [
+        "B",
+        "B",
+        "B",
+        "B",
+        "A'",
+        "A'",
+        "A'",
+        "A'"
+      ],
+      "balance_20_60_150_1k_5k": [
+        15,
+        38,
+        41,
+        6
+      ]
+    },
+    {
+      "section": "build",
+      "bars": "21-24",
+      "chords": [
+        "Bb",
+        "Bb",
+        "C",
+        "C"
+      ],
+      "hook": [
+        "rise",
+        "rise",
+        "rise",
+        "rise"
+      ],
+      "balance_20_60_150_1k_5k": [
+        15,
+        41,
+        23,
+        21
+      ]
+    },
+    {
+      "section": "drop",
+      "bars": "25-28",
+      "chords": [
+        "Am",
+        "Bb",
+        "F",
+        "Gm"
+      ],
+      "hook": [
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "balance_20_60_150_1k_5k": [
+        11,
+        29,
+        24,
+        36
+      ]
+    },
+    {
+      "section": "results",
+      "bars": "29-31",
+      "chords": [
+        "Am",
+        "F",
+        "Bb"
+      ],
+      "hook": [
+        "A'",
+        "A'",
+        "A'"
+      ],
+      "balance_20_60_150_1k_5k": [
+        16,
+        43,
+        35,
+        6
+      ]
+    },
+    {
+      "section": "end",
+      "bars": "32-32",
+      "chords": [
+        "Am"
+      ],
+      "hook": [
+        "-"
+      ],
+      "balance_20_60_150_1k_5k": [
+        9,
+        54,
+        25,
+        12
+      ]
+    }
+  ],
+  "stem_rms_db_vs_kick": {
+    "kick": 0.0,
+    "bass": -2.5,
+    "lead": -4.0,
+    "harmony": -9.0,
+    "mid": -9.0,
+    "win": -8.0,
+    "hats": -12.0,
+    "clap": -9.0,
+    "roll": -9.0,
+    "crash": -14.0
+  },
+  "identical_neighbour_blocks": [],
+  "notes_per_bus": {
+    "kick": 123,
+    "bass": 351,
+    "lead": 211,
+    "harmony": 56,
+    "mid lo": 58,
+    "mid hi": 58,
+    "win 0": 2,
+    "win 1": 2,
+    "win 2": 2,
+    "hats": 114,
+    "clap": 30,
+    "roll": 36,
+    "crash": 2
+  },
+  "sync": "free race: not synced to contacts (owner, 2026-12-11); drop on the winner's downbeat (bar 25); no loop"
+}

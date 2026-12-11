@@ -1,0 +1,166 @@
+{
+  "loop": {
+    "seconds": 34.666666666666664,
+    "tail_folded_seconds": 0.094,
+    "lufs": -12.9,
+    "phone_lufs": -15.5,
+    "peak_dbfs": -2.9,
+    "gain_reduction": {
+      "over_1db_pct": 28.4,
+      "over_3db_pct": 1.0,
+      "over_6db_pct": 0.0,
+      "max_db": 4.2
+    }
+  },
+  "plan": [
+    {
+      "section": "hook",
+      "bars": "1-2",
+      "chords": [
+        "Fm",
+        "Gb"
+      ],
+      "what": "wide on BELT 4, push in: 1234 CLUNK, 4321 CLUNK (call: the wheels rolling; answer: the blocked button)",
+      "balance_20_60_150_1k_5k": [
+        1,
+        47,
+        45,
+        7
+      ]
+    },
+    {
+      "section": "apart",
+      "bars": "3-6",
+      "chords": [
+        "Fm",
+        "Db",
+        "Fm",
+        "Gb"
+      ],
+      "what": "4 screws spin out, the face plate drops away, the parts float apart; each wheel spins to show its notch; it all snaps back as a cutaway",
+      "balance_20_60_150_1k_5k": [
+        1,
+        44,
+        43,
+        11
+      ]
+    },
+    {
+      "section": "rule",
+      "bars": "7-8",
+      "chords": [
+        "Db",
+        "Ebm"
+      ],
+      "what": "one wheel turns slowly until its notch faces up (green tooth); the button: one green is not enough, CLUNK, the bar bounces on its spring",
+      "balance_20_60_150_1k_5k": [
+        2,
+        53,
+        40,
+        5
+      ]
+    },
+    {
+      "section": "codes",
+      "bars": "9-12",
+      "chords": [
+        "Fm",
+        "Gb",
+        "Db",
+        "Ebm"
+      ],
+      "what": "everyone's codes: 1111 (0/4) 2222 (1/4) 5555 (1/4) 2468 (3/4), each a CLUNK",
+      "balance_20_60_150_1k_5k": [
+        2,
+        44,
+        45,
+        9
+      ]
+    },
+    {
+      "section": "build",
+      "bars": "13-14",
+      "chords": [
+        "Db",
+        "Ebm"
+      ],
+      "what": "wheel 3 alone: up to 9 the wrong way, back down to 6, the thumb trembles on the button (snare roll)",
+      "balance_20_60_150_1k_5k": [
+        4,
+        65,
+        27,
+        4
+      ]
+    },
+    {
+      "section": "drop",
+      "bars": "15-18",
+      "chords": [
+        "Fm",
+        "Gb",
+        "Db",
+        "Ebm"
+      ],
+      "what": "the last click: 5, all green; the bar drops, the pulls spring out, the zip runs round, the lid bursts, the clothes land",
+      "balance_20_60_150_1k_5k": [
+        2,
+        42,
+        47,
+        10
+      ]
+    },
+    {
+      "section": "turn",
+      "bars": "19-20",
+      "chords": [
+        "Fm",
+        "Gb"
+      ],
+      "what": "the clothes fly back in, the lid slams, the zip runs back, the tabs click in, the wheels scramble; back to the wide shot",
+      "balance_20_60_150_1k_5k": [
+        1,
+        47,
+        43,
+        10
+      ]
+    }
+  ],
+  "identical_neighbour_blocks": [],
+  "stem_db_vs_kick": {
+    "kick": 0.0,
+    "sub": -3.0,
+    "bass": -2.0,
+    "lead": -3.0,
+    "clunk": -6.0,
+    "ding": -9.0,
+    "pops": -7.0,
+    "hats": -10.0,
+    "mid": -11.0,
+    "chord": -8.0,
+    "clap": -11.0,
+    "roll": -10.0
+  },
+  "harmony": {
+    "pitched_notes": 591,
+    "all_chord_tones": true,
+    "clipped_at_chord_changes": true
+  },
+  "sync": {
+    "events": 752,
+    "events_by_instrument": {
+      "bass": 218,
+      "chord": 4,
+      "clap": 10,
+      "clunk": 7,
+      "ding": 7,
+      "hats": 110,
+      "kick": 78,
+      "lead": 195,
+      "mid": 30,
+      "pops": 7,
+      "roll": 8,
+      "sub": 78
+    },
+    "max_event_off_frame_grid_frames": 0.5
+  }
+}

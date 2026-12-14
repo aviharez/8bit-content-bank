@@ -23,11 +23,16 @@ import { SewingMachine, SewingMachineCover } from "./videos/sewing-machine/Sewin
 import { TopBattle, TopBattleCover } from "./videos/top-battle/TopBattle";
 import { ColorMaze, ColorMazeCover } from "./videos/color-maze/ColorMaze";
 import { LuggageLock, LuggageLockCover } from "./videos/luggage-lock/LuggageLock";
+import { VendingMachine, VendingMachineCover } from "./videos/vending-machine/VendingMachine";
 
 // One folder per series; one registration per video. Entertainment series first, legacy science explainers after.
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="vending-machine">
+        <VendingMachine />
+        <VendingMachineCover />
+      </Folder>
       <Folder name="luggage-lock">
         <LuggageLock />
         <LuggageLockCover />

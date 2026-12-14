@@ -1,0 +1,164 @@
+{
+  "loop": {
+    "seconds": 32.0,
+    "tail_folded_seconds": 0.233,
+    "lufs": -12.2,
+    "phone_lufs": -15.5,
+    "peak_dbfs": -3.99,
+    "gain_reduction": {
+      "over_1db_pct": 25.2,
+      "over_3db_pct": 0.0,
+      "over_6db_pct": 0.0,
+      "max_db": 2.6
+    }
+  },
+  "plan": [
+    {
+      "section": "hook",
+      "bars": "1-2",
+      "chords": [
+        "Gm",
+        "Eb"
+      ],
+      "what": "wide: the stuck bag on B4; a washer, then a small coin rattle down the checker and CLUNK into the return cup",
+      "balance_20_60_150_1k_5k": [
+        4,
+        56,
+        21,
+        19
+      ]
+    },
+    {
+      "section": "inside",
+      "bars": "3-4",
+      "chords": [
+        "Gm",
+        "Cm"
+      ],
+      "what": "push into the checker: SIZE, MAGNET, WEIGHT, CASH/RETURN light up one a beat; a washer sticks to the magnet, is wiped off, CLUNK",
+      "balance_20_60_150_1k_5k": [
+        4,
+        56,
+        20,
+        20
+      ]
+    },
+    {
+      "section": "rule",
+      "bars": "5-6",
+      "chords": [
+        "Gm",
+        "Eb"
+      ],
+      "what": "one real coin, slowly on 8ths: passes SIZE, MAGNET, WEIGHT (a ding each), tips the cradle, into CASH: credit 1/2",
+      "balance_20_60_150_1k_5k": [
+        0,
+        49,
+        26,
+        25
+      ]
+    },
+    {
+      "section": "fakes",
+      "bars": "7-10",
+      "chords": [
+        "Gm",
+        "Eb",
+        "Cm",
+        "Eb"
+      ],
+      "what": "small coin (SIZE X), washer (MAGNET X), token (WEIGHT X), slug (MAGNET X): a CLUNK each",
+      "balance_20_60_150_1k_5k": [
+        2,
+        57,
+        23,
+        18
+      ]
+    },
+    {
+      "section": "build",
+      "bars": "11-14",
+      "chords": [
+        "Cm",
+        "Eb",
+        "Gm",
+        "Cm"
+      ],
+      "what": "the last coin passes, the cradle teeters and tips: credit 2/2; B4 pressed, the spiral turns, the bag teeters (snare roll)",
+      "balance_20_60_150_1k_5k": [
+        2,
+        65,
+        21,
+        11
+      ]
+    },
+    {
+      "section": "drop",
+      "bars": "15-18",
+      "chords": [
+        "Gm",
+        "Eb",
+        "Cm",
+        "Gm"
+      ],
+      "what": "the stuck bag falls, ours falls after it; they land, the flap swings, both shoot out onto the platform: 2 FOR 1",
+      "balance_20_60_150_1k_5k": [
+        4,
+        55,
+        29,
+        13
+      ]
+    },
+    {
+      "section": "turn",
+      "bars": "19-20",
+      "chords": [
+        "Eb",
+        "Cm"
+      ],
+      "what": "the bags skid apart and slide out of the shot; back to wide, the spiral turns once more and the next bag hangs over the edge: stuck again",
+      "balance_20_60_150_1k_5k": [
+        0,
+        64,
+        29,
+        7
+      ]
+    }
+  ],
+  "identical_neighbour_blocks": [],
+  "stem_db_vs_kick": {
+    "kick": 0.0,
+    "bass": -3.0,
+    "lead": -4.0,
+    "clunk": -6.0,
+    "ding": -9.0,
+    "pops": -7.0,
+    "hats": -16.0,
+    "mid": -11.0,
+    "chord": -8.0,
+    "clap": -11.0,
+    "roll": -10.0
+  },
+  "harmony": {
+    "pitched_notes": 402,
+    "all_chord_tones": true,
+    "clipped_at_chord_changes": true
+  },
+  "sync": {
+    "events": 775,
+    "events_by_instrument": {
+      "bass": 148,
+      "chord": 5,
+      "clap": 10,
+      "clunk": 7,
+      "ding": 12,
+      "hats": 312,
+      "kick": 82,
+      "lead": 136,
+      "mid": 30,
+      "pops": 17,
+      "roll": 16
+    },
+    "max_event_off_frame_grid_frames": 0
+  }
+}

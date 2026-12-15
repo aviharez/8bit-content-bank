@@ -89,7 +89,7 @@ Hard techno, **150 BPM** (12 frames a beat), **F Phrygian**, 24 bars. The style:
 | Loop | PASS | `check_loop.py` |
 | Packaging | PASS | MP4, covers, post.md, plan, sim, timeline, composer, WAV, report |
 | Originality | PASS | Our own dam, town and music in code; our own sub-line; no The Lab names, layout copy or tracks |
-| Release | PASS | Owner go-ahead 2026-12-15; Instagram scheduled 19 Dec 22:41 WIB; Facebook + TikTok saved as Buffer drafts (free plan's 10 scheduled posts full); YouTube pending (other Buffer account) |
+| Release | PASS | Owner go-ahead 2026-12-15; scheduled 19 Dec (WIB): Facebook 08:44, TikTok 09:34, Instagram 22:41; YouTube pending (other Buffer account) |
 
 - Captions were linted with `ig-caption/caption.py` and `ig-human/detect.py`:
   - **Instagram:** human score 84 PASS. Only warning: no explicit call to action, since the question is the ask.

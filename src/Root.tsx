@@ -26,12 +26,17 @@ import { LuggageLock, LuggageLockCover } from "./videos/luggage-lock/LuggageLock
 import { Elevator, ElevatorCover } from "./videos/elevator/Elevator";
 import { DamBreak, DamBreakCover } from "./videos/dam-break/DamBreak";
 import { Earthquake, EarthquakeCover } from "./videos/earthquake/Earthquake";
+import { Submarine, SubmarineCover } from "./videos/submarine/Submarine";
 import { VendingMachine, VendingMachineCover } from "./videos/vending-machine/VendingMachine";
 
 // One folder per series; one registration per video. Entertainment series first, legacy science explainers after.
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="submarine">
+        <Submarine />
+        <SubmarineCover />
+      </Folder>
       <Folder name="earthquake">
         <Earthquake />
         <EarthquakeCover />

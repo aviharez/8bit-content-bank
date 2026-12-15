@@ -83,7 +83,7 @@ Hard techno, **138.46 BPM** (13 frames a beat), **C Phrygian**, 24 bars. Contras
 | Loop | PASS | `check_loop.py` |
 | Packaging | PASS | MP4, covers, post.md, plan, sim, timeline, composer, WAV, report |
 | Originality | PASS | Our own console layout, tower and music in code; our own sub-line; no The Lab names, layout copy or tracks |
-| Release | RELEASE_PLACEHOLDER |
+| Release | PASS | Owner go-ahead 2026-12-16 ("Ok approved"); scheduled 20 Dec (WIB): Facebook 08:44, TikTok 09:34, Instagram 22:41; YouTube pending (other Buffer account) |
 
 - Captions were linted with `ig-caption/caption.py` and `ig-human/detect.py`:
   - **Instagram:** human score 79 PASS. Only warning: no explicit call to action, since the question is the ask.

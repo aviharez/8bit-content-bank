@@ -24,12 +24,17 @@ import { TopBattle, TopBattleCover } from "./videos/top-battle/TopBattle";
 import { ColorMaze, ColorMazeCover } from "./videos/color-maze/ColorMaze";
 import { LuggageLock, LuggageLockCover } from "./videos/luggage-lock/LuggageLock";
 import { Elevator, ElevatorCover } from "./videos/elevator/Elevator";
+import { DamBreak, DamBreakCover } from "./videos/dam-break/DamBreak";
 import { VendingMachine, VendingMachineCover } from "./videos/vending-machine/VendingMachine";
 
 // One folder per series; one registration per video. Entertainment series first, legacy science explainers after.
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="dam-break">
+        <DamBreak />
+        <DamBreakCover />
+      </Folder>
       <Folder name="elevator">
         <Elevator />
         <ElevatorCover />

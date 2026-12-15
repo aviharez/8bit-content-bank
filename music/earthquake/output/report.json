@@ -1,0 +1,13 @@
+{
+  "seconds": 41.6,
+  "tail_folded_seconds": 1.0,
+  "lufs": -13.5,
+  "phone_lufs": -15.5,
+  "peak_dbfs": -3.65,
+  "gain_reduction": {
+    "over_1db_pct": 21.0,
+    "over_3db_pct": 0.0,
+    "over_6db_pct": 0.0,
+    "max_db": 3.0
+  }
+}

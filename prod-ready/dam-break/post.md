@@ -1,4 +1,4 @@
-# How a Dam Breaks (E13): the owner liked v1 on 2026-12-15 ("Wah oke sih ini"); no go-ahead to post yet
+# How a Dam Breaks (E13): approved 2026-12-15 ("Wah oke sih ini", then "Boleh" to post)
 
 Series: Scenarios (the dam's sensors, as sound) · Channel: Square Wave Lab (`@squarewavelab`).
 - This is the first video after the 2026-12-15 pivot to dramatic scenarios (`docs/reference-the-lab.md`).
@@ -89,7 +89,7 @@ Hard techno, **150 BPM** (12 frames a beat), **F Phrygian**, 24 bars. The style:
 | Loop | PASS | `check_loop.py` |
 | Packaging | PASS | MP4, covers, post.md, plan, sim, timeline, composer, WAV, report |
 | Originality | PASS | Our own dam, town and music in code; our own sub-line; no The Lab names, layout copy or tracks |
-| Release | NOT VERIFIED | Needs the owner's go-ahead to post |
+| Release | PASS | Owner go-ahead 2026-12-15; Instagram scheduled 19 Dec 22:41 WIB; Facebook + TikTok saved as Buffer drafts (free plan's 10 scheduled posts full); YouTube pending (other Buffer account) |
 
 - Captions were linted with `ig-caption/caption.py` and `ig-human/detect.py`:
   - **Instagram:** human score 84 PASS. Only warning: no explicit call to action, since the question is the ask.
@@ -146,7 +146,7 @@ How a Dam Breaks
 
 ## Before you post
 
-- [ ] Owner go-ahead to post
+- [x] Owner go-ahead to post
 - [ ] Listen on a phone speaker (kick and sub forward; the function lead on top)
 - [ ] Same day on all platforms
 - [ ] Pin a first comment: `When would you have run? 👇`

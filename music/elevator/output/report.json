@@ -1,0 +1,147 @@
+{
+  "loop": {
+    "seconds": 37.333333333333336,
+    "tail_folded_seconds": 0.0,
+    "lufs": -13.4,
+    "phone_lufs": -15.5,
+    "peak_dbfs": -2.8,
+    "gain_reduction": {
+      "over_1db_pct": 36.2,
+      "over_3db_pct": 2.1,
+      "over_6db_pct": 0.0,
+      "max_db": 4.4
+    }
+  },
+  "plan": [
+    {
+      "section": "hook",
+      "bars": "1-2",
+      "chords": [
+        "Dm",
+        "Bb"
+      ],
+      "what": "wide: the glass lift rides down (rope stripes on 8ths); the 4 cables SNAP on 16ths, it falls; freeze, rewind",
+      "balance_20_60_150_1k_5k": [
+        5,
+        54,
+        35,
+        7
+      ]
+    },
+    {
+      "section": "slowmo",
+      "bars": "3-6",
+      "chords": [
+        "Dm",
+        "Gm",
+        "Bb",
+        "Dm"
+      ],
+      "what": "SLOW-MO x-ray, one step a bar: 1 the weights swing out, 2 the jaw grabs the red rope, 3 the rope pulls the lever and wedges up, 4 the wedges squeeze the rails, sparks, stop",
+      "balance_20_60_150_1k_5k": [
+        2,
+        50,
+        34,
+        14
+      ]
+    },
+    {
+      "section": "recap",
+      "bars": "7-8",
+      "chords": [
+        "Gm",
+        "Bb"
+      ],
+      "what": "wide x-ray: the chain lights up top to bottom, 1-2-3-4 on quarters, then 8ths, then 16ths; rewind",
+      "balance_20_60_150_1k_5k": [
+        3,
+        33,
+        53,
+        11
+      ]
+    },
+    {
+      "section": "build",
+      "bars": "9-12",
+      "chords": [
+        "Dm",
+        "Bb",
+        "Gm",
+        "Bb"
+      ],
+      "what": "real speed: the car rides back up to the top floor; it waits there while strands ping off the cables (snare roll); the kick drops out; SNAP",
+      "balance_20_60_150_1k_5k": [
+        5,
+        44,
+        40,
+        11
+      ]
+    },
+    {
+      "section": "drop",
+      "bars": "13-16",
+      "chords": [
+        "Dm",
+        "Bb",
+        "Gm",
+        "Dm"
+      ],
+      "what": "the fall, the governor trips (CLACK), the lever yanks, the wedges bite with sparks, stop; IT HELD! letter by letter; the wedges cool",
+      "balance_20_60_150_1k_5k": [
+        2,
+        46,
+        36,
+        16
+      ]
+    },
+    {
+      "section": "turn",
+      "bars": "17-20",
+      "chords": [
+        "Bb",
+        "Gm",
+        "Bb",
+        "Gm"
+      ],
+      "what": "rewind: the car rises back to the top floor a stripe a beat, the cables rejoin one a beat, and it rides down into the first frame",
+      "balance_20_60_150_1k_5k": [
+        4,
+        48,
+        35,
+        13
+      ]
+    }
+  ],
+  "identical_neighbour_blocks": [],
+  "stem_db_vs_kick": {
+    "kick": 0.0,
+    "bass": -3.0,
+    "lead": -3.0,
+    "clack": -6.0,
+    "hats": -12.0,
+    "mid": -11.0,
+    "chord": -8.0,
+    "clap": -11.0,
+    "roll": -10.0
+  },
+  "harmony": {
+    "pitched_notes": 514,
+    "all_chord_tones": true,
+    "clipped_at_chord_changes": true
+  },
+  "sync": {
+    "events": 694,
+    "events_by_instrument": {
+      "bass": 246,
+      "chord": 18,
+      "clack": 6,
+      "clap": 6,
+      "hats": 160,
+      "kick": 70,
+      "lead": 146,
+      "mid": 28,
+      "roll": 14
+    },
+    "max_event_off_frame_grid_frames": 0.5
+  }
+}

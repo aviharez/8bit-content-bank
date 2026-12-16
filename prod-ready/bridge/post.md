@@ -69,7 +69,7 @@ Hard techno, **150 BPM** (12 frames a beat), **D Phrygian dominant**, 24 bars.
 | Loop | PASS | `check_loop.py` |
 | Packaging | PASS | MP4, covers, post.md, plan, sim, timeline, composer, WAV, report |
 | Originality | PASS | Our own bridge, scene, layout and music in code; no The Lab names, layout copy or tracks |
-| Release | PASS | Owner go-ahead 2026-12-16 ("Approve") |
+| Release | PASS | Owner go-ahead 2026-12-16 ("Approve"); Buffer scheduled 22 Dec WIB: Facebook 08:44, TikTok 09:34, Instagram 22:41; YouTube pending (other Buffer account) |
 
 Captions linted with `ig-caption/caption.py` and `ig-human/detect.py`: Instagram 69.2, Facebook 61, TikTok 62
 (REVIEW: short casual lines by the house rule); every structural check PASS.
